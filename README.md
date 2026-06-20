@@ -1,4 +1,4 @@
-# pdGrass — Parallel Distributed Graph Sparsification
+# pdGrass — Parallel Density-Aware Algorithm for Graph Spectral Sparsification
 
 pdGrass produces a sparse subgraph of a weighted undirected graph that
 preserves the graph's spectral properties. The sparsified graph is
